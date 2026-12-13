@@ -1,0 +1,11 @@
+{
+  "name": "songwriting",
+  "version": "1.0.0",
+  "description": "Check song lyrics and a title against existing songs before you release them.",
+  "author": {
+    "name": "umsungjun"
+  },
+  "homepage": "https://github.com/umsungjun/skills",
+  "repository": "https://github.com/umsungjun/skills",
+  "license": "MIT"
+}

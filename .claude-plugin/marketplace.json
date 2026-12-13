@@ -1,0 +1,14 @@
+{
+  "name": "umsungjun-skills",
+  "description": "Free Agent Skills by umsungjun",
+  "owner": {
+    "name": "umsungjun"
+  },
+  "plugins": [
+    {
+      "name": "songwriting",
+      "source": "./plugins/songwriting",
+      "description": "Check song lyrics and a title against existing songs before you release them."
+    }
+  ]
+}
