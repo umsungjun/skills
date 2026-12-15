@@ -6,7 +6,7 @@ Free Agent Skills for Claude Code and other assistants that read `SKILL.md` fold
 
 ```shell
 claude plugin marketplace add umsungjun/skills
-claude plugin install songwriting@umsungjun-skills
+claude plugin install lyrics-originality@umsungjun-skills
 ```
 
 Or copy a skill folder from `plugins/<plugin>/skills/` into `~/.claude/skills/`.
@@ -15,7 +15,7 @@ Or copy a skill folder from `plugins/<plugin>/skills/` into `~/.claude/skills/`.
 
 | Skill | Plugin | What it does |
 | --- | --- | --- |
-| [lyrics-originality-check](plugins/songwriting/skills/lyrics-originality-check/README.md) | songwriting | Check song lyrics and a title against existing songs before you release them. |
+| [lyrics-originality-check](plugins/lyrics-originality/skills/lyrics-originality-check/README.md) | lyrics-originality | Check song lyrics and a title against existing songs before you release them. |
 
 ## How they were tested
 

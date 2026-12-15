@@ -10,7 +10,7 @@ Claude Code, as a plugin:
 
 ```shell
 claude plugin marketplace add umsungjun/skills
-claude plugin install songwriting@umsungjun-skills
+claude plugin install lyrics-originality@umsungjun-skills
 ```
 
 Or copy the `lyrics-originality-check` folder into `~/.claude/skills/`. Other assistants that read `SKILL.md` folders can use the same folder in their own skills directory.

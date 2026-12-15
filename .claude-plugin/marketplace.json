@@ -6,8 +6,8 @@
   },
   "plugins": [
     {
-      "name": "songwriting",
-      "source": "./plugins/songwriting",
+      "name": "lyrics-originality",
+      "source": "./plugins/lyrics-originality",
       "description": "Check song lyrics and a title against existing songs before you release them."
     }
   ]
