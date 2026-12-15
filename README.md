@@ -17,6 +17,17 @@ Or copy a skill folder from `plugins/<plugin>/skills/` into `~/.claude/skills/`.
 | --- | --- | --- |
 | [lyrics-originality-check](plugins/lyrics-originality/skills/lyrics-originality-check/README.md) | lyrics-originality | Check song lyrics and a title against existing songs before you release them. |
 
+## Paid skills
+
+Longer workflows, sold on Capafy as one-time downloads. Each listing shows its test results and limits.
+
+| Skill | Price | What it does |
+| --- | --- | --- |
+| [biography-studio](https://capafy.ai/agent/biography-studio/4311341585) | $9 | Turn a real person's life into a fact-checked video script, period character sheets and scene image prompts for faceless biography, history and documentary channels. |
+| [originality-songwriter](https://capafy.ai/agent/originality-songwriter-lyrics-plagiarism-check/6402665676) | $5 | Write original song lyrics and a Suno style prompt with plagiarism checks built in, or check lyrics you already have. |
+| [read-aloud-ready](https://capafy.ai/agent/read-aloud-ready/3387001360) | $5 | Turn a children's story the user wrote (or a short premise) into a picture book or story-video plan, and check it before it reaches a child. |
+| [verified-shorts](https://capafy.ai/agent/verified-shorts/2162258926) | $5 | Write a ready-to-record faceless short video script (YouTube Shorts, Reels, TikTok; 30 to 60 s) in which every narrated fact and every on-screen word is backed by a sentence quoted from a source page that was opened, then re-checked by a separate checker who recomputes the numbers. |
+
 ## How they were tested
 
 Each skill is run on test cases with known problems planted in them, and every output is checked automatically against what was planted.
